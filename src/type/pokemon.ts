@@ -3,4 +3,9 @@ export interface Pokemon {
     name: string
     image: string
     description: string
+    discovered: boolean
+    types: string[]
+    height: number
+    weight: number
+    abilities: string[]
 }
